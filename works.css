@@ -1,0 +1,388 @@
+.works__title--section {
+  font-family: 'Heebo';
+  font-style: normal;
+  font-size: 44px;
+  line-height: 60px;
+  font-weight: 900;
+  color: #21243D;
+}
+
+.work__title--first,
+.work__title--second,
+.work__title--third,
+.work__title--fourth {
+  margin-top: -1rem;
+  
+  font-family: 'Heebo';
+  font-size: 30px;
+  line-height: 44px;
+  font-weight: 700;
+  color: #21243D;
+}
+
+.work__body {
+  flex: 1;
+  margin-left: 0.5rem;
+  max-width: 418px;
+}
+
+.work__excerpt {
+  width: 418px;
+  height: 93px;
+  
+  font-family: 'Heebo';
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+  color: #21243D;
+}
+
+.work__tag {
+  font-family: 'Heebo';
+  font-size: 20px;
+  line-height: 29px;
+  font-weight: 400;
+  color: #8695A4;
+}
+
+.work__year {
+  width: 50px;
+  height: 32px;
+  
+  font-family: 'Heebo';
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 900;
+  color: #FFFFFF;
+}
+
+.work__thumb {
+  width: 246px;
+  height: 180px;
+  border-radius: 6px;
+  opacity: 100%;
+}
+
+.work__link {
+  overflow: hidden;
+  display: block;
+  border-radius: 6px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.work__link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.work__link:hover .work__thumb {
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+}
+
+.work__title-link {
+  text-decoration: none;
+  color: inherit;
+  transition: color 0.3s ease;
+}
+
+.work__title-link:hover {
+  color: #FF6464;
+}
+
+.work__title-link:hover .work__title {
+  color: #FF6464;
+}
+
+.work {
+  overflow: visible;
+  
+  position: relative;
+  
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 2rem;
+  
+  margin-top: 2rem;
+  margin-bottom: 4rem;
+  padding-bottom: 2rem;
+  
+  border-bottom: 1px solid #E0E0E0;
+}
+
+.work__mobile-image,
+.work__mobile-text {
+  display: none;
+}
+
+.nav__link--works.active {
+  position: relative;
+  font-weight: 700 !important;
+  color: #FF6464 !important;
+}
+
+.nav__link--works.active::after {
+  position: absolute;
+  right: 0;
+  bottom: -5px;
+  left: 0;
+  
+  height: 3px;
+  
+  background: linear-gradient(90deg, #FF6464, #FF8E8E);
+  border-radius: 2px;
+  
+  animation: pulse 2s infinite;
+
+  content: '';
+}
+
+.nav__link--works:hover {
+  color: #FF6464 !important;
+  transition: color 0.3s ease;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+
+@media (max-width: 768px) {
+  .works {
+    margin-top: -4rem !important;
+  }
+
+  .works__title--section {
+    margin-top: 1rem;
+    margin-bottom: 2rem;
+    font-size: 1.875rem;
+  }
+
+  .work {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+
+  .work__thumb {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+  }
+
+  .work__body {
+    margin-left: 0;
+    max-width: 100%;
+  }
+
+  .work__title--first,
+  .work__title--second,
+  .work__title--third,
+  .work__title--fourth {
+    margin-bottom: 0.5rem;
+    font-size: 1.5rem;
+  }
+
+  .work__excerpt {
+    width: 100%;
+    height: auto;
+    font-size: 0.9rem;
+  }
+
+  .work__mobile-image {
+    display: block;
+    margin-top: 1rem;
+  }
+
+  .work__mobile-thumb {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+  }
+
+  .work__mobile-text {
+    display: block !important;
+    margin-top: 1rem;
+  }
+
+  .work__mobile-title,
+  .work__title--first {
+    margin-bottom: 0.5rem;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #21243D;
+  }
+
+  .work__mobile-meta {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .work__mobile-year,
+  .work__year {
+    padding: 0.25rem 0.5rem;
+    background-color: #21243D;
+    border-radius: 16px;
+    font-size: 0.9rem;
+    color: white;
+  }
+
+  .work__mobile-tag,
+  .work__tag {
+    font-family: 'Heebo';
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+    color: #8695A4;
+  }
+
+  .work__mobile-excerpt,
+  .work__excerpt {
+    font-size: 0.9rem;
+    color: #21243D;
+    line-height: 1.5;
+  }
+
+  .work:first-child {
+    margin-top: -2rem;
+  }
+
+  .work:nth-child(3),
+  .work:nth-child(4) {
+    display: none;
+  }
+
+  .work:nth-child(2) {
+    display: none;
+  }
+
+  .footer {
+    margin-top: 40rem !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .works {
+    margin-top: -4rem !important;
+  }
+
+  .works__title--section {
+    margin-top: 1rem;
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+  }
+
+  .work {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+
+  .work__thumb {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+  }
+
+  .work__body {
+    margin-left: 0;
+    max-width: 100%;
+  }
+
+  .work__title--first,
+  .work__title--second,
+  .work__title--third,
+  .work__title--fourth {
+    margin-bottom: 0.5rem;
+    font-size: 1.25rem;
+  }
+
+  .work__excerpt {
+    width: 100%;
+    height: auto;
+    font-size: 0.8rem;
+  }
+
+  .work__mobile-image {
+    display: block;
+    margin-top: 1rem;
+  }
+
+  .work__mobile-thumb {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+  }
+
+  .work__mobile-text {
+    display: block !important;
+    margin-top: 1rem;
+  }
+
+  .work__mobile-title,
+  .work__title--first,
+  .work__title--second,
+  .work__title--third,
+  .work__title--fourth {
+    margin-bottom: 0.5rem;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #21243D;
+  }
+
+  .work__mobile-meta {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .work__mobile-year,
+  .work__year {
+    padding: 0.25rem 0.5rem;
+    background-color: #21243D;
+    border-radius: 16px;
+    font-size: 0.9rem;
+    color: white;
+  }
+
+  .work__mobile-tag,
+  .work__tag {
+    font-family: 'Heebo';
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+    color: #8695A4;
+  }
+
+  .work__mobile-excerpt,
+  .work__excerpt {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: #21243D;
+  }
+
+  .work:first-child {
+    margin-top: -2rem;
+  }
+
+  .work:nth-child(3),
+  .work:nth-child(4) {
+    display: none;
+  }
+
+  .work:nth-child(2) {
+    display: none;
+  }
+
+  .footer {
+    margin-top: 40rem !important;
+  }
+}
